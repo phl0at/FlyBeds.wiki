@@ -1,5 +1,4 @@
-# FlyBeds
-## API Documentation
+# FlyBeds API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
