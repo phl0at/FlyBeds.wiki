@@ -1,8 +1,4 @@
 # FlyBeds
-
-## Database Schema Design
-![db-schema](./images/DB_SCHEMA.png)
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
